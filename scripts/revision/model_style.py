@@ -15,8 +15,13 @@ MODEL_STYLE = {
     "DeepSeek V3.2": ("*", "#393b79"),
 }
 
-# shorter labels for tight legends
-DISPLAY = {"Mistral Medium 3.5": "Mistral Med. 3.5"}
+# legend labels: the model names as written in the paper (the keys above are used in the data files)
+DISPLAY = {
+    "Sonnet 4.6": "Claude Sonnet 4.6",
+    "Gemini 3 flash preview": "Gemini 3 Flash Preview",
+    "Qwen 3.5 397B": "Qwen3.5 397B",
+    "Nemotron 3 Super": "Nemotron 3 Super 120B",
+}
 
 
 def label(short):
